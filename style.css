@@ -1,0 +1,18 @@
+/* External styling */
+
+
+body {
+    background-color: brown;
+    color: ghostwhite;
+    
+}
+
+
+/* Internal styling */
+h1{
+    color: yellow;
+}
+
+h2{
+    color:orange;
+}
